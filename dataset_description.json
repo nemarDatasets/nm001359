@@ -1,0 +1,48 @@
+{
+  "Name": "U-Limb (Averta et al., 2021)",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Giuseppe Averta",
+    "Federica Barontini",
+    "Vincenzo Catrambone",
+    "Sami Haddadin",
+    "Giacomo Handjaras",
+    "Jeremia P. O. Held",
+    "Tingli Hu",
+    "Eike Jakubowitz",
+    "Christoph Kanzler",
+    "Johannes K\u00fchn",
+    "Olivier Lambercy",
+    "Andrea Leo",
+    "Alina Obermeier",
+    "Emiliano Ricciardi",
+    "Anne Schwarz",
+    "Gaetano Valenza",
+    "Antonio Bicchi",
+    "Matteo Bianchi"
+  ],
+  "HowToAcknowledge": "Please cite Averta et al. (2021) GigaScience (doi:10.1093/gigascience/giab043) and Harvard Dataverse doi:10.7910/DVN/FU3QZ9 (v4.0).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1093/gigascience/giab043"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.7910/DVN/FU3QZ9",
+      "DOI": "10.7910/DVN/FU3QZ9",
+      "Version": "4.0"
+    }
+  ],
+  "EthicsApprovals": [
+    "All participants gave written informed consent before the start of the experiment. Experiments performed at MHH were approved by the Ethics Committee of Hannover Medical School (Approval No. 3364-2016)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "mne_bids",
+      "Version": "0.20.0",
+      "Description": "Converted 12-channel 2000 Hz surface EMG CSV trials from U-Limb MHH (Group B healthy + Group beta stroke) to BIDS EDF."
+    }
+  ]
+}

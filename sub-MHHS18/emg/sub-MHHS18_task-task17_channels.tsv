@@ -1,0 +1,13 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+DC	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+BB	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+TB	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+FDS	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+ED	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+BR	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+FCU	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+ECU	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+PT	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+FCR	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+APB	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+ADM	EMG	µV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a

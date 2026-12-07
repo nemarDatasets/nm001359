@@ -1,0 +1,19 @@
+{
+  "TaskName": "task01",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 2000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 21.0,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "TODO FIXME please complete this field",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 12,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}
