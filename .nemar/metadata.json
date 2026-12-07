@@ -1,0 +1,203 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Giuseppe Averta": {
+      "orcid": "0000-0003-1212-3465",
+      "affiliations": [
+        {
+          "name": "University of Pisa and Istituto Italiano di Tecnologia"
+        }
+      ]
+    },
+    "Federica Barontini": {
+      "orcid": "0000-0002-9088-3366",
+      "affiliations": [
+        {
+          "name": "University of Pisa and Istituto Italiano di Tecnologia"
+        }
+      ]
+    },
+    "Vincenzo Catrambone": {
+      "orcid": "0000-0001-9030-7601",
+      "affiliations": [
+        {
+          "name": "University of Pisa"
+        }
+      ]
+    },
+    "Sami Haddadin": {
+      "orcid": "0000-0001-7696-4955",
+      "affiliations": [
+        {
+          "name": "Chair of Robotics Science and Systems Intelligence, Munich School of Roboticsand Machine Intelligence, Technical University Munich (TUM) D-80797, Munich, Germany"
+        }
+      ]
+    },
+    "Giacomo Handjaras": {
+      "orcid": "0000-0001-5677-8434",
+      "affiliations": [
+        {
+          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca,Italy"
+        }
+      ]
+    },
+    "Jeremia P. O. Held": {
+      "orcid": "0000-0001-5373-2000",
+      "affiliations": [
+        {
+          "name": "Division of Vascular Neurology and Neurorehabilitation, Department of Neurology, University of Zurich, Frauenklinikstrasse 26, 8006 Zürich, Switzerland"
+        }
+      ]
+    },
+    "Tingli Hu": {},
+    "Eike Jakubowitz": {
+      "orcid": "0000-0002-3356-9207",
+      "affiliations": [
+        {
+          "name": "Laboratory for Biomechanics and Biomaterials (LBB), Department of Orthopaedic Surgery, Hannover Medical School, Hannover, Germany"
+        }
+      ]
+    },
+    "Christoph Kanzler": {
+      "orcid": "0000-0003-1214-8347",
+      "affiliations": [
+        {
+          "name": "Rehabilitation Engineering Laboratory, Institute of Robotics and Intelligent Systems, Department of Health Sciences and Technology, ETH Zurich, Switzerland"
+        }
+      ]
+    },
+    "Johannes Kühn": {
+      "orcid": "0000-0003-2537-9160",
+      "affiliations": [
+        {
+          "name": "Chair of Robotics Science and Systems Intelligence, Munich School of Roboticsand Machine Intelligence, Technical University Munich (TUM) D-80797, Munich, Germany"
+        }
+      ]
+    },
+    "Olivier Lambercy": {
+      "orcid": "0000-0002-0760-7054",
+      "affiliations": [
+        {
+          "name": "Rehabilitation Engineering Laboratory, Institute of Robotics and Intelligent Systems, Department of Health Sciences and Technology, ETH Zurich, Switzerland"
+        }
+      ]
+    },
+    "Andrea Leo": {
+      "orcid": "0000-0002-1948-6608",
+      "affiliations": [
+        {
+          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca,Italy"
+        }
+      ]
+    },
+    "Alina Obermeier": {},
+    "Emiliano Ricciardi": {
+      "orcid": "0000-0002-7178-9534",
+      "affiliations": [
+        {
+          "name": "MoMiLab Research Unit, IMT School for Advanced Studies Lucca, Lucca,Italy"
+        }
+      ]
+    },
+    "Anne Schwarz": {
+      "orcid": "0000-0001-8943-5673",
+      "affiliations": [
+        {
+          "name": "Division of Vascular Neurology and Neurorehabilitation, Department of Neurology, University of Zurich, Frauenklinikstrasse 26, 8006 Zürich, Switzerland"
+        }
+      ]
+    },
+    "Gaetano Valenza": {
+      "orcid": "0000-0001-6574-1879",
+      "affiliations": [
+        {
+          "name": "University of Pisa"
+        }
+      ]
+    },
+    "Antonio Bicchi": {
+      "orcid": "0000-0001-8635-5571",
+      "affiliations": [
+        {
+          "name": "University of Pisa and Istituto Italiano di Tecnologia"
+        }
+      ]
+    },
+    "Matteo Bianchi": {
+      "orcid": "0000-0003-4747-1697",
+      "affiliations": [
+        {
+          "name": "University of Pisa"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/FU3QZ9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/gigascience/giab043",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001359",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001359",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "U-Limb (Averta et al., 2021)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "818 MB (1190 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset is a BIDS EDF conversion of the Hannover Medical School (MHH) cohort from the multi-center U-Limb database on arm motion control. It contains 12-channel upper-limb surface EMG recorded at 2,000 Hz from 20 healthy participants and 20 post-stroke participants, comprising 1,188 recordings across tasks. Consecutive trials for each task are concatenated and marked with trial onset annotations.",
+  "methods_description": "Twelve-channel upper-limb surface EMG was recorded at 2,000 Hz in volts. Raw CSV trial files were converted to BIDS EDF with MNE-BIDS, concatenating consecutive trials per task and annotating trial onsets.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "upper limb"
+    },
+    {
+      "term": "arm motion control"
+    },
+    {
+      "term": "healthy participants"
+    }
+  ],
+  "source_hash": "eca803df62f901eb863cdfbee0680b979d64f18a5cbca8b40c59a222460e04e2"
+}
