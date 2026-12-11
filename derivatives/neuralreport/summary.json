@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T23:10:40+00:00",
   "dataset_id": "bids_mhh",
-  "dataset_title": "U-Limb (Averta et al., 2021)",
+  "dataset_title": "U-Limb: Hannover Medical School raw surface EMG subset",
   "modality": "emg",
   "wrapper_class": "BidsEmg",
   "tier": "light",

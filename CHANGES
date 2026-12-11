@@ -1,3 +1,6 @@
+1.0.2 2026-12-11
+  - Resolve nm001359 audit (#620): subset title, verbatim MHH ethics substring, contributor roles, and specific omissions.
+
 1.0.1 2026-12-11
   - Preserve original 1.0.0 CHANGES history, add 1.0.1 release entry, and verify .gitattributes + NeuralReport.
 

@@ -1,7 +1,7 @@
 {
-  "Name": "U-Limb (Averta et al., 2021)",
+  "Name": "U-Limb: Hannover Medical School raw surface EMG subset",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "raw",
   "License": "CC0-1.0",
   "Authors": [
@@ -36,7 +36,7 @@
     }
   ],
   "EthicsApprovals": [
-    "All participants gave written informed consent before the start of the experiment. Experiments performed at MHH were approved by the Ethics Committee of Hannover Medical School (Approval No. 3364-2016)."
+    "experiments performed at MHH were approved by the Ethics Committee of Hannover Medical School"
   ],
   "GeneratedBy": [
     {

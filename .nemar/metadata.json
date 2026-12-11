@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "U-Limb (Averta et al., 2021)",
+  "title": "U-Limb: Hannover Medical School raw surface EMG subset",
   "description": "This dataset is a BIDS EDF conversion of the Hannover Medical School (MHH) surface EMG cohort from the multi-center U-Limb database on arm motion control. It includes 40 participants (20 healthy, 20 post-stroke) with 1,188 recordings of 12-channel upper-limb surface EMG sampled at 2,000 Hz. Consecutive trials per task are concatenated and marked with trial onset annotations.",
   "methods_description": "Twelve upper-limb surface EMG channels were recorded at 2,000 Hz during arm motion tasks. Trial CSV files were converted to BIDS EDF with MNE-BIDS, and consecutive trials per task were concatenated with trial onset annotations.",
   "license": "CC0-1.0",
