@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "U-Limb: Hannover Medical School raw surface EMG subset",
-  "description": "This dataset is a BIDS EDF conversion of the Hannover Medical School (MHH) surface EMG cohort from the multi-center U-Limb database on arm motion control. It includes 40 participants (20 healthy, 20 post-stroke) with 1,188 recordings of 12-channel upper-limb surface EMG sampled at 2,000 Hz. Consecutive trials per task are concatenated and marked with trial onset annotations.",
-  "methods_description": "Twelve upper-limb surface EMG channels were recorded at 2,000 Hz during arm motion tasks. Trial CSV files were converted to BIDS EDF with MNE-BIDS, and consecutive trials per task were concatenated with trial onset annotations.",
+  "description": "Raw surface electromyography (sEMG) recordings from the Hannover Medical School (MHH) site of the multi-center U-Limb database on arm motion control. It includes 20 healthy participants and 20 post-stroke participants, with 12 upper-limb sEMG channels sampled at 2,000 Hz. The recordings are converted to BIDS EDF and amount to 1,188 recordings, about 4.8 hours of raw trial data.",
+  "methods_description": "Twelve-channel upper-limb surface EMG was recorded at 2,000 Hz during arm motion tasks. Consecutive trials per task were concatenated into single EDF files, with trial onset annotations. The original CSV trial files were converted to BIDS EDF using MNE-BIDS.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -145,12 +145,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
+      "term": "surface EMG"
+    },
+    {
       "term": "Stroke",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
-    },
-    {
-      "term": "surface EMG"
     },
     {
       "term": "upper limb"
@@ -159,7 +159,7 @@
       "term": "arm motion control"
     },
     {
-      "term": "BIDS"
+      "term": "motor control"
     }
   ],
   "related_identifiers": [
@@ -199,5 +199,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "62b88b91e832adf2d4f4cbac52b84d5e11af207c6ace458918572c906b86a181"
+  "source_hash": "25eb81a88be32293d3ea5491a0319c9fb6db2794b185561da1f49377fd057ba2"
 }
