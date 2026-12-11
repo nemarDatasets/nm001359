@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "U-Limb (Averta et al., 2021)",
+  "description": "This dataset is a BIDS EDF conversion of the Hannover Medical School (MHH) cohort from the multi-center U-Limb database on arm motion control. It contains 12-channel upper-limb surface EMG recordings sampled at 2,000 Hz from 20 healthy participants and 20 post-stroke participants, totalling 1,188 recordings. Consecutive trials for each task are concatenated and marked with trial onset annotations.",
+  "methods_description": "Twelve upper-limb surface EMG channels were recorded at 2,000 Hz. Original CSV trial files were converted to EDF with MNE-BIDS, and consecutive trials per task were concatenated with trial_N onset annotations.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Giuseppe Averta": {
       "orcid": "0000-0003-1212-3465",
@@ -133,6 +138,30 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "upper limb"
+    },
+    {
+      "term": "arm motion control"
+    },
+    {
+      "term": "motor control"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/FU3QZ9",
@@ -155,14 +184,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "U-Limb (Averta et al., 2021)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "818 MB (1190 files)"
   ],
@@ -172,32 +198,6 @@
     ".json",
     ".md",
     ".tsv"
-  ],
-  "description": "This dataset is a BIDS EDF conversion of the Hannover Medical School (MHH) cohort from the multi-center U-Limb database on arm motion control. It contains 12-channel upper-limb surface EMG recorded at 2,000 Hz from 20 healthy participants and 20 post-stroke participants, comprising 1,188 recordings across tasks. Consecutive trials for each task are concatenated and marked with trial onset annotations.",
-  "methods_description": "Twelve-channel upper-limb surface EMG was recorded at 2,000 Hz in volts. Raw CSV trial files were converted to BIDS EDF with MNE-BIDS, concatenating consecutive trials per task and annotating trial onsets.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "surface EMG"
-    },
-    {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
-    },
-    {
-      "term": "upper limb"
-    },
-    {
-      "term": "arm motion control"
-    },
-    {
-      "term": "healthy participants"
-    }
   ],
   "source_hash": "eca803df62f901eb863cdfbee0680b979d64f18a5cbca8b40c59a222460e04e2"
 }
