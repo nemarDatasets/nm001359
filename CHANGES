@@ -1,3 +1,6 @@
+1.0.3 2026-12-16
+  - Regenerated real derivatives/neuralreport/ via neural_report_qc.
+
 1.0.2 2026-12-11
   - Resolve nm001359 audit (#620): subset title, verbatim MHH ethics substring, contributor roles, and specific omissions.
 

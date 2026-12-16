@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `U-Limb: A multi-modal, multi-center database on arm motion control in healthy and post-stroke conditions (MHH EMG cohort)`.
+Automated signal quality and feasibility summary for `U-Limb: Hannover Medical School raw surface EMG subset`.
 
 - **QC Status**: PASSED
 - **Modality**: EMG
