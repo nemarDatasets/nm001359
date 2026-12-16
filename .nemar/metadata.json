@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "U-Limb: Hannover Medical School raw surface EMG subset",
-  "description": "Raw surface electromyography (sEMG) recordings from the Hannover Medical School (MHH) site of the multi-center U-Limb database on arm motion control. It includes 20 healthy participants and 20 post-stroke participants, with 12 upper-limb sEMG channels sampled at 2,000 Hz. The recordings are converted to BIDS EDF and amount to 1,188 recordings, about 4.8 hours of raw trial data.",
-  "methods_description": "Twelve-channel upper-limb surface EMG was recorded at 2,000 Hz during arm motion tasks. Consecutive trials per task were concatenated into single EDF files, with trial onset annotations. The original CSV trial files were converted to BIDS EDF using MNE-BIDS.",
+  "description": "This dataset is a BIDS EDF conversion of the Hannover Medical School (MHH) subset of the U-Limb multi-center database on arm motion control. It contains 12-channel, 2,000 Hz upper-limb surface EMG recordings from 40 participants (20 healthy and 20 post-stroke), totaling 1,188 recordings across several tasks. Consecutive trials per task are concatenated and marked with trial onset annotations.",
+  "methods_description": "Twelve upper-limb surface EMG channels were recorded at 2,000 Hz at Hannover Medical School. Original CSV trial files were converted to EDF with MNE-BIDS, and consecutive trials per task were concatenated with trial_N onset annotations. Experiments were approved by the Hannover Medical School Ethics Committee.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -197,7 +197,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "25eb81a88be32293d3ea5491a0319c9fb6db2794b185561da1f49377fd057ba2"
+  "source_hash": "a9add4b9d4a7076901d00534db01b81335bb4c4e93d3046339b4649d1e88792a"
 }
