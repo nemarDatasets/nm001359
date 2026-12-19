@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "U-Limb: Hannover Medical School raw surface EMG subset",
-  "description": "This dataset is a BIDS EDF conversion of the Hannover Medical School (MHH) subset of the U-Limb multi-center database on arm motion control. It contains 12-channel, 2,000 Hz upper-limb surface EMG recordings from 40 participants (20 healthy and 20 post-stroke), totaling 1,188 recordings across several tasks. Consecutive trials per task are concatenated and marked with trial onset annotations.",
-  "methods_description": "Twelve upper-limb surface EMG channels were recorded at 2,000 Hz at Hannover Medical School. Original CSV trial files were converted to EDF with MNE-BIDS, and consecutive trials per task were concatenated with trial_N onset annotations. Experiments were approved by the Hannover Medical School Ethics Committee.",
+  "description": "This dataset is a BIDS EDF conversion of the Hannover Medical School (MHH) subset of the U-Limb database. It contains 12-channel upper-limb surface EMG recorded at 2,000 Hz from 20 healthy participants and 20 post-stroke participants during arm motion tasks. Consecutive trials per task are concatenated, with trial onset annotations. U-Limb is a multi-center resource on arm motion control in healthy and post-stroke conditions.",
+  "methods_description": "Twelve upper-limb surface EMG channels were recorded at 2,000 Hz at Hannover Medical School. Raw trial CSV files were converted to BIDS EDF with MNE-BIDS, concatenating consecutive trials per task and marking trial onsets with annotations.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -159,7 +159,7 @@
       "term": "arm motion control"
     },
     {
-      "term": "motor control"
+      "term": "healthy participants"
     }
   ],
   "related_identifiers": [
@@ -200,5 +200,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a9add4b9d4a7076901d00534db01b81335bb4c4e93d3046339b4649d1e88792a"
+  "source_hash": "b901109aed0eb07d565096444f345aacd136c6413441cbd90f77219f3e327328"
 }
