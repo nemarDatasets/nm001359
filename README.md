@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001359-blue)](https://doi.org/10.82901/nemar.nm001359)
+
 # U-Limb: Hannover Medical School raw surface EMG subset
 
 Raw BIDS EDF conversion of the Hannover Medical School (MHH, Group B healthy + Group beta post-stroke) 12-channel surface EMG cohort from Source title: U-Limb (doi:10.7910/DVN/FU3QZ9, Version "4.0", CC0-1.0, Averta et al. 2021 doi:10.1093/gigascience/giab043).
